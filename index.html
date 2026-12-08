@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EssentialLink AI | Essential Service Companion</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="/">EssentialLink <span>AI</span></a>
+    <span class="tag">A companion for essential service journeys</span>
+  </header>
+  <main>
+    <section class="hero">
+      <p class="eyebrow">TRUSTED GUIDANCE · ONE STEP AT A TIME</p>
+      <h1>Start with your situation.<br><span>Find your next trusted action.</span></h1>
+      <p class="intro">Describe what you or your family are trying to do. The prototype will suggest a starting journey and practical next steps.</p>
+    </section>
+
+    <section class="panel">
+      <label for="situation">What is your situation?</label>
+      <textarea id="situation" rows="4" placeholder="Example: My daughter has joined college and we need to understand education support options."></textarea>
+      <div class="controls">
+        <label class="language-label" for="language">Preferred language</label>
+        <select id="language">
+          <option>English</option>
+          <option>Tamil (demo label only)</option>
+        </select>
+        <button id="guideBtn">Find my next step <span>→</span></button>
+      </div>
+      <p class="hint">Demo input examples: student / college / scholarship, farmer / crop, senior citizen / pension.</p>
+      <div id="result" class="result" aria-live="polite"></div>
+    </section>
+
+    <section class="principles">
+      <article><div class="icon">01</div><h3>Understand the situation</h3><p>Identify a likely essential-service journey from the user's description.</p></article>
+      <article><div class="icon">02</div><h3>Guide the next action</h3><p>Show a structured starting path instead of an overwhelming list.</p></article>
+      <article><div class="icon">03</div><h3>Keep it trustworthy</h3><p>Direct users to official channels for current rules and verification.</p></article>
+    </section>
+    <footer>EssentialLink AI · Early-stage prototype · Not an official government service</footer>
+  </main>
+  <script src="{{ url_for('static', filename='app.js') }}"></script>
+</body>
+</html>
